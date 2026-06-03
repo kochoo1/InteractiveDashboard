@@ -1,0 +1,63 @@
+:root{
+    --bs-primary:#8b5cf6;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+.hero{
+    background:rgba(255,255,255,0.05);
+    padding:40px;
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+}
+
+.stat-card{
+    background:rgba(255,255,255,0.06);
+    border:none;
+    color:white;
+    border-radius:20px;
+    transition:0.3s;
+    backdrop-filter:blur(10px);
+}
+
+.stat-card:hover{
+    transform:translateY(-10px);
+}
+
+.navbar{
+    background:#111827;
+}
+
+.modal-content{
+    border-radius:15px;
+}
+.modal-content{
+    background: #ffffff !important;
+    color: #111 !important;
+}
+
+.modal-body{
+    background: #ffffff !important;
+    color: #111 !important;
+}
+
+.modal-header{
+    background: #f8f9fa !important;
+    color: #111 !important;
+}
+
+.modal-title{
+    color: #111 !important;
+}
+
+.form-label{
+    color: #111 !important;
+}
+
+.form-control{
+    color: #111 !important;
+    background-color: #fff;
+}
